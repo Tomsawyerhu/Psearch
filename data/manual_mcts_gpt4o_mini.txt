@@ -1,0 +1,208 @@
+Chart_1,True
+Chart_3,True
+Chart_4,True
+Chart_5,True
+Chart_7,True
+Chart_8,True
+Chart_9,False,The original `endIndex < 0` check was removed
+Chart_10,False,ImageMapUtilities.htmlEscapewas changed totoolTipText.replace("\"", "&quot;")which cannot cover all cases
+Chart_11,True
+Chart_13,True
+Chart_17,False,It uses `new` directly instead of `clone`
+Chart_20,True
+Chart_26,True
+Cli_3,False,Casting to Double ignores Long
+Cli_4,True
+Cli_5,True
+Cli_8,True
+Cli_9,True
+Cli_11,True
+Cli_17,True
+Cli_19,True,The semantics are identical; the GPT version is just more verbose
+Cli_26,True
+Cli_28,True
+Cli_35,True
+Cli_40,True,Both add a ThrowException hint; the difference is minor and can be considered correct
+Closure_2,False, implicitProtoreturns directly when it is null
+Closure_5,True,The GPT version adds a parent check, but it is safe in context
+Closure_7,False, The GPT-generated patch is more permissive
+Closure_10,False, returns `maybeStringHelper` under any condition
+Closure_18,False,adds `options.closurePass`
+Closure_19,True,The `break` logic is the same
+Closure_22,True
+Closure_31,True
+Closure_38,True,The GPT-generated version is more concise
+Closure_52,True
+Closure_56,False,The GPT-generated answer calls `substring` directly, which may cause an exception
+Closure_57,True
+Closure_61,True
+Closure_62,True
+Closure_65,True
+Closure_70,True
+Closure_73,True
+Closure_77,True
+Closure_78,True
+Closure_86,True
+Closure_92,True
+Closure_94,False,It misses many cases
+Closure_97,True,The reference answer is simpler, but the semantics are the same
+Closure_109,False
+Closure_119,True
+Closure_122,False
+Closure_124,True
+Closure_125,False
+Closure_126,True
+Closure_128,True
+Closure_129,False
+Closure_131,False
+Closure_145,False
+Closure_152,True
+Closure_161,True,Semantically equivalent
+Closure_168,True,`<2` and `<=1` are semantically equivalent
+Codec_3,True
+Codec_5,False,decodeSizehardcodes 2
+Codec_7,True
+Codec_9,False
+Codec_17,True
+Codec_18,True
+Compress_1,True
+Compress_7,True
+Compress_11,False
+Compress_13,False
+Compress_17,True,The while-loop body was moved into the condition without changing semantics
+Compress_21,True
+Compress_23,False
+Compress_24,True
+Compress_26,True
+Compress_28,False
+Compress_30,True
+Compress_31,False
+Compress_32,True
+Compress_38,False
+Compress_44,True
+Compress_45,True,GPT is more verbose
+Compress_46,False,It does not handle negative values
+Csv_2,True
+Csv_4,True
+Csv_5,True,GPT is more verbose
+Csv_9,True
+Csv_10,True
+Csv_11,True
+Csv_14,False
+Csv_15,False
+Gson_5,True
+Gson_11,True
+Gson_12,True
+Gson_13,True
+Gson_15,True
+Gson_16,True
+JacksonCore_5,True
+JacksonCore_6,True,The GPT version is redundant but still correct
+JacksonCore_8,True
+JacksonCore_25,True
+JacksonDatabind_1,True
+JacksonDatabind_8,False
+JacksonDatabind_27,True
+JacksonDatabind_34,True
+JacksonDatabind_42,True
+JacksonDatabind_46,True
+JacksonDatabind_57,True
+JacksonDatabind_58,False
+JacksonDatabind_63,False
+JacksonDatabind_64,False
+JacksonDatabind_70,True
+JacksonDatabind_89,False
+JacksonDatabind_91,True
+JacksonDatabind_92,False
+JacksonDatabind_97,True
+JacksonDatabind_99,True
+JacksonDatabind_101,False
+JacksonDatabind_102,True,It keeps an unnecessary if-statement
+JacksonXml_3,True
+Jsoup_1,True
+Jsoup_10,True
+Jsoup_20,True,Essentially the same
+Jsoup_24,False
+Jsoup_25,True
+Jsoup_39,False
+Jsoup_40,True
+Jsoup_41,True
+Jsoup_42,True
+Jsoup_45,True
+Jsoup_46,True
+Jsoup_48,True
+Jsoup_49,True
+Jsoup_55,True
+Jsoup_57,True
+Jsoup_59,True
+Jsoup_70,True
+Jsoup_72,True
+Jsoup_80,True
+Jsoup_85,True
+Jsoup_88,True,Checks for not-null in a different way
+Jsoup_89,True
+Jsoup_90,True
+JxPath_8,True,The GPT answer is more concise
+Lang_12,False,It misses the empty-string check and exception
+Lang_14,True
+Lang_16,True
+Lang_18,True,It rewrites the ternary expression into multiple if-statements
+Lang_21,True
+Lang_22,False,It does not check boundary conditions
+Lang_24,True
+Lang_28,True
+Lang_33,True
+Lang_38,True
+Lang_39,True
+Lang_40,True
+Lang_43,True
+Lang_44,True
+Lang_45,True
+Lang_51,True
+Lang_52,True
+Lang_55,True
+Lang_57,False
+Lang_59,True
+Math_2,True
+Math_3,False
+Math_5,True
+Math_11,True
+Math_19,True
+Math_23,True
+Math_24,True
+Math_25,False
+Math_26,True
+Math_27,True
+Math_28,False
+Math_32,True
+Math_41,True
+Math_42,True
+Math_45,True
+Math_50,False
+Math_53,True
+Math_57,True
+Math_59,True
+Math_60,True
+Math_69,True
+Math_70,True
+Math_72,True
+Math_73,True
+Math_82,False
+Math_85,True
+Math_86,False
+Math_89,True
+Math_91,True
+Math_94,True
+Math_95,True,The if-statement is moved earlier
+Math_96,True,GPT is somewhat too wordy
+Math_97,False
+Math_101,False
+Math_103,False
+Math_106,True
+Mockito_1,False
+Mockito_26,True
+Mockito_29,True
+Mockito_33,True
+Mockito_34,True
+Mockito_38,False,nullThe null-case handling is incorrect
+Time_19,True
