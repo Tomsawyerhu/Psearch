@@ -1,6 +1,6 @@
 # PSearch
-This is the official implementation of PSearch: Search-based Patch Generation in the Era of LLM-based
-Automated Program Repair.
+This is the official implementation of *PSearch: Search-based Patch Generation in the Era of LLM-based
+Automated Program Repair*, Accepted to IEEE/ACM International Conference on Automated Software Engineering (ASE 2026).
 
 ## Requirements
 + Gradle: 8.11.1
@@ -180,4 +180,15 @@ bash scripts/vul_mcts.sh
 | Vanilla LLMs    | Qwen3-Coder-480B | 113      | 37.67%    | 2026-03-22 |
 
 
-
+## Cite
+```
+@misc{hu2026psearchsearchbasedpatchgeneration,
+      title={PSearch: Search-based Patch Generation in the Era of LLM-based Automated Program Repair}, 
+      author={Haichuan Hu and Ye Shang and Weifeng Sun and Quanjun Zhang},
+      year={2026},
+      eprint={2507.01827},
+      archivePrefix={arXiv},
+      primaryClass={cs.SE},
+      url={https://arxiv.org/abs/2507.01827}, 
+}
+```
